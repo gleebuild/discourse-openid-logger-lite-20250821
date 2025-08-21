@@ -1,0 +1,1 @@
+module OpenidLoggerLite; end

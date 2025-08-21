@@ -1,0 +1,3 @@
+en:
+  site_settings:
+    openid_logger_lite_enabled: "Enable the OpenID logger lite plugin"
